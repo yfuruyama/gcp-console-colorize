@@ -1,14 +1,6 @@
 gcp-console-colorize
 ===
 
-A chrome extension to change the header color for GCP console.
-
-![screenshot](https://raw.github.com/yfuruyama/gcp-console-colorize/master/image/gcp-console-colorize.png)
-
-## Install
-
-[Install from Chrome Web Store](https://chrome.google.com/webstore/detail/gcp-console-colorize/higjahjicmccalicmgfpokdmooopdhej?utm_source=gmail)
-
-## Alternatives
-
-- Firefox extension: [araigumaG/gcp-console-colorize-firefox](https://github.com/araigumaG/gcp-console-colorize-firefox)
+> [!IMPORTANT]
+> This repository is archived and the Chrome extension is no longer maintained.
+> Please use the official [environment tag support](https://docs.cloud.google.com/resource-manager/docs/creating-managing-projects#designate_project_environments_with_tags) to distinguish projects in Google Cloud Console.
